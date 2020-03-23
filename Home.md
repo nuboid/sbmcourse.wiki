@@ -1,1 +1,1 @@
-Welcome to the sbmcourse wiki!
+Welcome to the ## sbmcourse `wiki`!
